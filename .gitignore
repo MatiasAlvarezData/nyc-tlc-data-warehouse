@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project NYC TLC
+.env
+data/
+*.parquet
+*.csv
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
